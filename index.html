@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista de Chamada</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+  <header>
+    <h1>Lista de Chamada</h1>
+    <p>Controle de presença por faculdade e data</p>
+  </header>
+
+  <section class="card">
+    <h2>Registrar pessoa</h2>
+
+    <label for="nome">Nome</label>
+    <input id="nome" type="text" placeholder="Digite o nome" autocomplete="name">
+
+    <label for="data">Data</label>
+    <input id="data" type="date">
+
+    <label for="faculdade">Faculdade</label>
+    <select id="faculdade">
+      <option value="">Selecione</option>
+      <option>FATEC</option>
+      <option>UNESP</option>
+      <option>Anhanguera</option>
+    </select>
+
+    <button id="btnRegistrar">Registrar presença</button>
+    <p id="mensagem" class="mensagem"></p>
+  </section>
+
+  <section class="card">
+    <div class="linha-titulo">
+      <h2>Lista de presença</h2>
+      <span id="contador">0 pessoas</span>
+    </div>
+
+    <div class="filtros">
+      <div>
+        <label for="filtroData">Filtrar por data</label>
+        <input id="filtroData" type="date">
+      </div>
+      <div>
+        <label for="filtroFaculdade">Filtrar faculdade</label>
+        <select id="filtroFaculdade">
+          <option value="">Todas</option>
+          <option>FATEC</option>
+          <option>UNESP</option>
+          <option>Anhanguera</option>
+        </select>
+      </div>
+      <div>
+        <label for="busca">Pesquisar nome</label>
+        <input id="busca" type="search" placeholder="Nome...">
+      </div>
+    </div>
+
+    <div id="lista"></div>
+  </section>
+
+  <footer>
+    <small>Protótipo de lista de chamada</small>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
